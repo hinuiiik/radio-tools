@@ -58,7 +58,7 @@ const formSchema = z.object({
         .string()
         .min(2, {message: "Callsign must be at least 2 characters."})
         .max(10, {message: "Callsign must be at most 10 characters."}),
-    operator: z.string({required_error: "Please select an operator."}),
+    operator: z.string({error: "Please select an operator."}),
 });
 
 export default function SubmitCallsign() {
